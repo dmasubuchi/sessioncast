@@ -403,3 +403,5 @@ Free to fork, modify, and use commercially. If you present this at a conference,
 
 ![Footer illustration](docs/images/footer-pipeline.png)
 <!-- 🍌 Nanobanana prompt: a warm and satisfying final frame — a radio tower at sunset, with data streams flowing upward becoming sound waves, becoming stars. 21:9 cinematic -->
+
+<!-- ci diagnostic fixture -->
